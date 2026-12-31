@@ -9,13 +9,14 @@ We’re building a free, open-source way for players to book and pay for a court
 
 ## Get notified when the demo is ready
 
-**[Aanmelden voor de demo](mailto:hello@book4padel.com?subject=Book4Padel%20%7C%20Aanmelding%20demo%20via%20GitHub&body=Hallo%20Book4Padel%2C%0D%0A%0D%0AHoud%20me%20op%20de%20hoogte%20zodra%20de%20demo%20voor%20baaneigenaren%20klaar%20is.%0D%0A%0D%0AClub%20of%20academie%3A%20%0D%0AMijn%20interesse%20%28laat%20staan%20wat%20past%29%3A%0D%0A-%20Pay%20%26%20Play%20%28gratis%20software%20voor%20directe%20baanverhuur%29%0D%0A-%20Lessen%20%28betaald%29%0D%0A-%20Partner%20Channels%20%28betaald%29%0D%0A%0D%0AGroet%2C%0D%0A)** · **[Sign up for the demo](mailto:hello@book4padel.com?subject=Book4Padel%20%7C%20Demo%20signup%20via%20GitHub&body=Hello%20Book4Padel%2C%0D%0A%0D%0APlease%20email%20me%20when%20the%20demo%20for%20court%20owners%20is%20ready.%0D%0A%0D%0AClub%20or%20academy%3A%20%0D%0AI%27m%20interested%20in%20%28keep%20all%20that%20apply%29%3A%0D%0A-%20Pay%20%26%20Play%20%28free%20direct%20court%20booking%20software%29%0D%0A-%20Lessons%20%28paid%29%0D%0A-%20Partner%20Channels%20%28paid%29%0D%0A%0D%0ABest%2C%0D%0A)**
-
+**[Aanmelden voor de demo](mailto:hello@book4padel.com?subject=Book4Padel%20%7C%20Aanmelding%20demo%20via%20GitHub&body=Hallo%20Book4Padel%2C%0D%0A%0D%0AHoud%20me%20op%20de%20hoogte%20zodra%20de%20demo%20voor%20baaneigenaren%20klaar%20is.%0D%0A%0D%0AClub%20of%20academie%3A%20%0D%0AMijn%20interesse%20%28laat%20staan%20wat%20past%29%3A%0D%0A-%20Pay%20%26%20Play%20%28gratis%20software%20voor%20directe%20baanverhuur%29%0D%0A-%20Lessen%20%28betaald%29%0D%0A-%20Partner%20Channels%20%28betaald%29%0D%0A%0D%0AGroet%2C%0D%0A)**<br>
 Vul je clubnaam en interesse in en verstuur de e-mail. Geen GitHub-account nodig.
 
+**[Sign up for the demo](mailto:hello@book4padel.com?subject=Book4Padel%20%7C%20Demo%20signup%20via%20GitHub&body=Hello%20Book4Padel%2C%0D%0A%0D%0APlease%20email%20me%20when%20the%20demo%20for%20court%20owners%20is%20ready.%0D%0A%0D%0AClub%20or%20academy%3A%20%0D%0AI%27m%20interested%20in%20%28keep%20all%20that%20apply%29%3A%0D%0A-%20Pay%20%26%20Play%20%28free%20direct%20court%20booking%20software%29%0D%0A-%20Lessons%20%28paid%29%0D%0A-%20Partner%20Channels%20%28paid%29%0D%0A%0D%0ABest%2C%0D%0A)**<br>
 Add your club name and interests, then send the email. No GitHub account required.
 
-If your email app doesn’t open, email **hello@book4padel.com** with the subject **Book4Padel demo**. Please leave out player and bank details.
+**Geen mailapp? / No email app?**<br>
+hello@book4padel.com · Subject **Book4Padel demo**
 
 **In development.** This is our product plan. The booking software, open-source license and installation guide have yet to be published.
 
