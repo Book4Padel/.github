@@ -5,27 +5,34 @@
 
 # Pay & Play for padel court owners
 
-We’re building an open-source booking engine for padel venues. Our goal is simple. Players should be able to book and pay on your own website, while your team manages one court calendar across all sales channels.
+We’re building a free, open-source way for players to book and pay for a court directly with your club. You set the prices, choose the hours and receive payments through your own payment provider.
 
-## One court, one calendar
+**In development.** This is our product plan. The booking software, open-source license and installation guide have yet to be published.
 
-Imagine a coach reserves Court 3 from 6 to 7:30 pm. A player on your website wants to start at 7 pm. A booking partner asks for the same court at 7:30 pm. The engine should decline the overlapping request and offer the later slot. Every channel should get its answer from the same calendar.
+## Pay & Play — free and open source
 
-## What we’re building first
+- Share a booking link on your website, send it to returning players or put a QR code at reception.
+- Manage court availability, set peak and off-peak rates and block time for training or maintenance.
+- Let players choose a time, see the full price, pay online and receive a confirmation.
+- Connect your club’s payment account so your provider pays out to your own bank account.
 
-- **Direct bookings.** Let players choose a court, see the full price and pay under your venue’s brand.
-- **Court management.** Set peak and off-peak rates, reserve time for lessons and block courts for maintenance.
-- **Reliable checkout.** Hold the slot while a player pays and recover the original booking if the connection drops.
-- **Partner access.** Give approved channels a documented way to check availability, request a reservation and cancel it.
+We plan to charge **no Book4Padel subscription or commission on direct court bookings**. Your payment provider’s fees still apply. You can run direct bookings without either paid module.
 
-## Project status
+## Optional paid modules
 
-Book4Padel is in development. We plan to publish the booking engine under an open-source license. This profile describes the intended product. A licensed release and installation instructions are still pending.
+| Module | What it adds |
+| --- | --- |
+| **Lessons** | Sell individual lessons, group courses and clinics. Schedule coaches, take enrolments, manage waiting lists and track payments per player. |
+| **Partner Channels** | Choose which court hours to offer on supported external booking platforms. Keep availability, reservations and cancellations in sync with your club calendar. |
 
-**Can players book through Playtomic?** We haven’t verified a way for Playtomic to place bookings in a Book4Padel calendar. The [public club API](https://helpmanager.playtomic.com/hc/en-gb/articles/38836515997073-Playtomic-API-Complete-Guide) is read-only. [Playtomic Connect](https://playtomic.com/connect) offers a partner program, but its public overview doesn’t document this booking flow.
+For example, blocking Court 2 for coaching on Tuesday evening is free. Selling eight places in that class and filling a cancellation from the waiting list is part of **Lessons**. Distributing unfilled court hours through a connected marketplace is part of **Partner Channels**.
+
+## Will Playtomic be supported?
+
+We haven’t confirmed that Playtomic can book directly into a Book4Padel calendar. Its [public club API](https://helpmanager.playtomic.com/hc/en-gb/articles/38836515997073-Playtomic-API-Complete-Guide) is read-only. [Playtomic Connect](https://playtomic.com/connect) offers a partner program, but we have no confirmed integration.
 
 ## Help shape the first release
 
-Do you manage padel courts or run an academy? Tell us how you handle a last-minute cancellation and which booking channels you use. Please leave out player details.
+Which court hours would you like to sell directly, and which channels do you use today? We’d like to hear from court owners and academy managers. Please leave out player details.
 
 [Book4Padel.com](https://book4padel.com) · [hello@book4padel.com](mailto:hello@book4padel.com)
